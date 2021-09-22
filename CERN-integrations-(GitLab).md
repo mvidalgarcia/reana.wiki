@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Ideally, in order for the GitLab webhook to access your machine, you should be inside the CERN network, with an accesssible hostname.
+- Ideally, in order for the GitLab webhook to access your machine, you should be inside the CERN network, with an accessible hostname.
 
 ## Authentication
 
