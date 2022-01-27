@@ -1,11 +1,11 @@
 Prepare 0.8.X release PRs.
 
 Test integration on many examples before merging and pushing images:
-- [ ] Kubernetes (tested all demos)
+- [ ] Kubernetes
 
 Test HTCondor/Slurm compute backends again:
-- [ ] HTCondor (tested helloworld)
-- [ ] Slurm (tested roofit demo)
+- [ ] HTCondor (`reana-dev run-example -c DEMO -b htcondorcern --submit-only`)
+- [ ] Slurm (`reana-dev run-example -c DEMO -b slurmcern --submit-only`)
 
 Shared components:
 - [ ] pytest-reana
